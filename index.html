@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A responsive music player built with HTML, CSS and JavaScript.">
+
+    <title>CodeAlpha Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="music-player">
+
+        <!-- Header -->
+        <header class="player-header">
+            <h1>Music Player</h1>
+            <p>CodeAlpha Frontend Development</p>
+        </header>
+
+
+        <!-- Album Cover and Song Information -->
+        <section class="album-section">
+
+            <div class="album-art">
+                <img
+                    id="cover"
+                    src="assets/images/cover1.jpg"
+                    alt="Album Cover"
+                >
+            </div>
+
+            <div class="song-info">
+                <h2 id="song-title">Song One</h2>
+                <p id="artist">Artist One</p>
+            </div>
+
+        </section>
+
+
+        <!-- Audio Element -->
+        <audio id="audio"></audio>
+
+
+        <!-- Progress Bar -->
+        <section class="progress-section">
+
+            <span id="current-time">0:00</span>
+
+            <input
+                type="range"
+                id="progress"
+                min="0"
+                max="100"
+                value="0"
+            >
+
+            <span id="duration">0:00</span>
+
+        </section>
+
+
+        <!-- Music Controls -->
+        <section class="controls">
+
+            <button
+                id="previous"
+                class="control-btn"
+                aria-label="Previous song"
+            >
+                ⏮
+            </button>
+
+            <button
+                id="play"
+                class="play-btn"
+                aria-label="Play song"
+            >
+                ▶
+            </button>
+
+            <button
+                id="next"
+                class="control-btn"
+                aria-label="Next song"
+            >
+                ⏭
+            </button>
+
+        </section>
+
+
+        <!-- Volume Control -->
+        <section class="volume-section">
+
+            <span>🔊</span>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="1"
+                step="0.01"
+                value="1"
+                aria-label="Volume"
+            >
+
+        </section>
+
+
+        <!-- Playlist -->
+        <section class="playlist-section">
+
+            <h2>Playlist</h2>
+
+            <ul id="playlist">
+
+                <!-- Song 1 -->
+                <li class="playlist-item active" data-index="0">
+
+                    <div>
+                        <strong>Song One</strong>
+                        <span>Artist One</span>
+                    </div>
+
+                    <span>▶</span>
+
+                </li>
+
+
+                <!-- Song 2 -->
+                <li class="playlist-item" data-index="1">
+
+                    <div>
+                        <strong>Song Two</strong>
+                        <span>Artist Two</span>
+                    </div>
+
+                    <span>▶</span>
+
+                </li>
+
+
+                <!-- Song 3 -->
+                <li class="playlist-item" data-index="2">
+
+                    <div>
+                        <strong>Song Three</strong>
+                        <span>Artist Three</span>
+                    </div>
+
+                    <span>▶</span>
+
+                </li>
+
+
+                <!-- Song 4 -->
+                <li class="playlist-item" data-index="3">
+
+                    <div>
+                        <strong>Song Four</strong>
+                        <span>Artist Four</span>
+                    </div>
+
+                    <span>▶</span>
+
+                </li>
+
+
+                <!-- Song 5 -->
+                <li class="playlist-item" data-index="4">
+
+                    <div>
+                        <strong>Song Five</strong>
+                        <span>Artist Five</span>
+                    </div>
+
+                    <span>▶</span>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
